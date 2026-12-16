@@ -36,3 +36,7 @@ DSA:
 "Algorithms" 
 https://github.com/Sonu-kumar-web/Algorithms-book/blob/master/Algorithhms%204th%20Edition%20by%20Robert%20Sedgewick%2C%20Kevin%20Wayne.pdf
 
+Current Career Path: 
+
+Junior Software Dev (Curr) ---> SWE Level I/II (Goal By 1-2 years)
+
