@@ -27,7 +27,7 @@ Processes
 - __Registers__ also form part of the machine state since many instructions explicitly read or update registers
 - Special registers include the program counter, sometimes called the instruction pointer tells us which insturction of the program to execute next. Stack and frame pointers track function parameters, local variables and return addresses.
 
- __ TIP: SEPARATE POLICY AND MECHANISM
+ __TIP: SEPARATE POLICY AND MECHANISM
 In many operating systems, a common design paradigm is to separate
 high-level policies from their low-level mechanisms [L+75]. You can
 think of the mechanism as providing the answer to a how question about
@@ -36,7 +36,7 @@ switch? The policy provides the answer to a which question; for example,
 which process should the operating system run right now? Separating the
 two allows one easily to change policies without having to rethink the
 mechanism and is thus a form of modularity, a general software design
-principle. __ 
+principle.__ 
 
 Process API's 
 ---------------------------------------
